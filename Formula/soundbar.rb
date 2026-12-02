@@ -1,8 +1,8 @@
 class Soundbar < Formula
   desc "Menu bar app that pins one window, dims the rest, and times the session"
   homepage "https://github.com/quannh287/soundbar"
-  url "https://github.com/quannh287/soundbar/archive/refs/tags/v0.12.0.tar.gz"
-  sha256 "924c2a03f5f8bd54fa27a449a811f5ebf1b8ecb48e9d5799ea4a7df775b798b0"
+  url "https://github.com/quannh287/soundbar/archive/refs/tags/v0.13.0.tar.gz"
+  sha256 "955a7888587ce6fae12a8d4465eff4ccc6add4dadedab6da109bb9ad49eeb28d"
   license "MIT"
   head "https://github.com/quannh287/soundbar.git", branch: "main"
 
